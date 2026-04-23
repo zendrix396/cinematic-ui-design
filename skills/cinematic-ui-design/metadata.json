@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "organization": "MotionSites Engineering",
+  "date": "April 2026",
+  "abstract": "Design guidelines for building cinematic, high-fidelity React interfaces. Focuses on immersive video backgrounds, liquid glass morphism, premium typography, and seamless transitions optimized for modern SaaS and Portfolio landing pages.",
+  "references": [
+    "https://motionsites.ai",
+    "https://react.dev",
+    "https://tailwindcss.com"
+  ]
+}
